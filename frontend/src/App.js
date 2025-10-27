@@ -32,6 +32,7 @@ export default function App() {
             <Link to="/login" style={{ marginRight: 12 }}>
               Login
             </Link>
+            <Link to="/register">Register</Link>
           </div>
         </nav>
         <div className="container">
